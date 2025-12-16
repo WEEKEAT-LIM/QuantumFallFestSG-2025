@@ -1,0 +1,27 @@
+[project]
+name = "singapore-2025"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12.11"
+dependencies = [
+    "imageio>=2.37.2",
+    "matplotlib>=3.10.7",
+    "numpy>=2.3.5",
+    "pennylane>=0.43.1",
+    "qiskit[visualization]>=2.2.3",
+    "qiskit-aer>=0.17.2",
+    "sympy>=1.14.0",
+    "qiskit-machine-learning>=0.8.2",
+    "qiskit-algorithms>=0.4.0",
+    "scikit-learn>=1.8.0",
+    "qiskit-optimization>=0.7.0",
+    "qiskit-finance>=0.4.1",
+    "pandas>=2.3.3",
+    "seaborn>=0.13.2",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.1.0",
+]
